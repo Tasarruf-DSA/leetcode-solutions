@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
-// Solved on: 2026-10-06T18:41:57.446Z
+// Solved on: 2026-12-29T15:59:03.708Z
 
 class Solution {
     public int maxProfit(int[] prices) {
